@@ -1,0 +1,17 @@
+[[main]]
+none = "none"
+
+[[main]]
+name = "Projects"
+url = "/posts/projects/"
+identifier = "KlCRfjLw2O"
+weight = 9_999
+
+[[main]]
+name = "Events"
+url = "/posts/events"
+identifier = "KlCRfjLw21"
+weight = 9_999
+
+[[footer]]
+none = "none"

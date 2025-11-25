@@ -1,0 +1,18 @@
+disabled = false
+languageCode = "en"
+languageName = "English"
+weight = 1
+title = "CoCo-Arcos "
+
+[params]
+displayName = "EN"
+isoCode = "en"
+rtl = false
+dateFormat = "2 January 2006"
+logo = "cocoarcos.png"
+
+["params.author"]
+name = "Coco-ARCOS"
+headline = "Computing Continuum projects of the ARCOS lab. <br></br> This site hosts the projects developed by the ARCOS lab in the Computing Continuum domain. The ARCOS lab is part of the <strong><a href='https://www.uc3m.es/research-groups/arcos' target='_blank' rel='noopener'>Coco-ARCOS research group</a></strong> at the University Carlos III of Madrid (UC3M), Spain."
+bio = "ARCOS research group at UC3M, Spain."
+image = "cocoarcos.png"
